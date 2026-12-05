@@ -1,0 +1,1 @@
+void edit(FILE *fptr,char * argv[]);
